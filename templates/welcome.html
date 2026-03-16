@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome | Well Page</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="page-bg">
+    <div class="welcome-shell">
+      <div class="welcome-card">
+        <div class="welcome-tag">Welcome Dashboard</div>
+        <h1>Welcome {{ user }}!</h1>
+        <p class="lead">This is my first welcome page project.<br />It is a small beginner project that I created while learning.<br />Thank you for visiting my project.</p>
+        <a href="/logout" class="secondary-btn">Logout</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

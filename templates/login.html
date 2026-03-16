@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Well Page</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="page-bg">
+    <div class="auth-shell">
+      <div class="auth-header">
+        <p class="eyebrow">Welcome back</p>
+        <h1>Login to your account</h1>
+        <p class="subtitle">Continue to your secure dashboard.</p>
+      </div>
+      <form method="POST" class="auth-form">
+        <label>
+          Username
+          <input type="text" name="username" placeholder="Enter username" required />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="Enter password" required />
+        </label>
+        <button type="submit" class="primary-btn">Sign In</button>
+      </form>
+      <p class="switch-line">New user? <a href="/signup">Create account</a></p>
+    </div>
+  </div>
+</body>
+</html>
